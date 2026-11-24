@@ -1,3 +1,5 @@
+Superpowered is sunsetting. Check out Yuby for your low-latency audio: https://yuby.com
+
 <p align="center"><img width="450" src="https://superpowered.com/images/superpowered-animated.svg"></p>
 
 Superpowered Inc develops the leading portable C++ Audio SDK, C++ Networking SDK, and C++ Crypto SDK featuring low-power and real-time latency. With builds for Desktop, Mobile, IoT and Embedded Devices, portable and cross-platform on Android, iOS, macOS, tvOS, Linux and Windows as well as processor-specific builds for ARM32, ARM64, x86, and x64.
